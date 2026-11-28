@@ -1,0 +1,14 @@
+[package]
+name = "metadata-here"
+description = "Detect and remove hidden metadata from images, documents, audio and video, fully offline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+metadata-here-core.workspace = true
+metadata-here-image.workspace = true
+metadata-here-document.workspace = true
+metadata-here-media.workspace = true

@@ -1,0 +1,30 @@
+# Build output (Cargo cache, release folder, installers and disk images)
+/target
+**/target
+/dist
+
+# Certificates, keys and local secrets: never commit them
+*.pfx
+*.p12
+*.key
+.env
+.env.*
+
+# Local tool settings
+.claude/settings.local.json
+.vscode/
+.idea/
+.vs/
+
+# Debug and build leftovers
+*.pdb
+*.ilk
+*.rs.bk
+*.log
+*.swp
+*.metadata-here-tmp
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

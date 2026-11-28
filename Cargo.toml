@@ -1,0 +1,54 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+default-members = [
+    "crates/metadata-here-core",
+    "crates/metadata-here-image",
+    "crates/metadata-here-document",
+    "crates/metadata-here-media",
+    "crates/metadata-here",
+    "crates/metadata-here-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://metadata.here"
+rust-version = "1.85"
+
+[workspace.dependencies]
+metadata-here-core = { path = "crates/metadata-here-core" }
+metadata-here-image = { path = "crates/metadata-here-image" }
+metadata-here-document = { path = "crates/metadata-here-document" }
+metadata-here-media = { path = "crates/metadata-here-media" }
+metadata-here = { path = "crates/metadata-here" }
+
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+hex = "0.4"
+ed25519-dalek = "2.2"
+getrandom = "0.3"
+base64 = "0.22"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde", "std"] }
+memmap2 = "0.9"
+rayon = "1.10"
+walkdir = "2"
+which = "8"
+directories = "6"
+quick-xml = "0.37"
+tempfile = "3"
+memchr = "2"
+kamadak-exif = "0.6"
+lopdf = "0.38"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

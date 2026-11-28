@@ -1,0 +1,40 @@
+[package]
+name = "metadata-here-app"
+description = "Native desktop app for metadata"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[lib]
+name = "metadata_here_app"
+path = "src/lib.rs"
+
+[[bin]]
+name = "metadata-here"
+path = "src/main.rs"
+
+[dependencies]
+metadata-here.workspace = true
+gpui = "0.2.2"
+interprocess = "2"
+flume = "0.11"
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+hex.workspace = true
+directories.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.55"
+windows-sys = { version = "0.61", features = ["Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
+
+[dev-dependencies]
+tempfile.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+image = "0.25"

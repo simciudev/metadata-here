@@ -95,6 +95,8 @@ pub struct Theme {
     pub accent: Hsla,
     pub selection: Hsla,
     /// The close caption button's hover, as Windows draws it.
+    /// Only the Windows caption buttons read it.
+    #[cfg_attr(not(windows), allow(dead_code))]
     pub caption_close: Hsla,
     /// What dims the window behind a dialog.
     pub scrim: Hsla,

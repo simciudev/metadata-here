@@ -1,0 +1,17 @@
+[package]
+name = "metadata-here-media"
+description = "metadata handlers for media formats"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+metadata-here-core.workspace = true
+memchr.workspace = true
+memmap2.workspace = true
+tempfile.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

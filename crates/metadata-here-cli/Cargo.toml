@@ -1,0 +1,20 @@
+[package]
+name = "metadata-here-cli"
+description = "Command-line interface for metadata"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "metadata"
+path = "src/main.rs"
+
+[dependencies]
+metadata-here.workspace = true
+clap.workspace = true
+anyhow.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+hex.workspace = true

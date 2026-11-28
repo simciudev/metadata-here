@@ -1,0 +1,19 @@
+[package]
+name = "metadata-here-image"
+description = "metadata handlers for image formats"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+metadata-here-core.workspace = true
+kamadak-exif.workspace = true
+memchr.workspace = true
+miniz_oxide = "0.8"
+crc32fast = "1.5"
+
+[dev-dependencies]
+tempfile.workspace = true
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "webp", "tiff"] }
